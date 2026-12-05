@@ -17,29 +17,31 @@ export type Post = {
 export const posts: Post[] = [
   {
     slug: "desplegar-portafolio-en-vercel",
-    date: "2026-11-28",
+    date: "2026-12-05",
     readingTime: 4,
-    tags: ["Next.js", "Vercel", "Tutorial"],
+    tags: ["Next.js", "Vercel", "Dominio"],
     title: {
       es: "Cómo desplegué este portafolio en Vercel",
       en: "How I deployed this portfolio on Vercel",
     },
     excerpt: {
-      es: "De local a producción en cinco minutos: los pasos que uso para publicar un sitio de Next.js gratis.",
-      en: "From local to production in five minutes: the steps I use to ship a Next.js site for free.",
+      es: "De local a producción en sixbloq.dev: repo en GitHub, deploy automático y dominio propio con HTTPS.",
+      en: "From local to production at sixbloq.dev: GitHub repo, automatic deploys and a custom domain with HTTPS.",
     },
     body: {
       es: [
-        "Tener un portafolio en local está bien, pero hasta que no tiene una URL pública no existe. Este sitio vive en Vercel, conectado directamente a un repositorio de GitHub: cada push a main lo redeplega solo.",
-        "El proceso es corto: subes el proyecto a GitHub, entras en vercel.com, importas el repositorio y Vercel detecta Next.js automáticamente. No hace falta configurar casi nada.",
-        "Lo que sí conviene cuidar es el dominio: puedes usar el subdominio gratuito *.vercel.app o conectar tu propio dominio desde la configuración del proyecto. También conviene revisar las variables de entorno si algún día el sitio deja de ser estático.",
-        "Y si prefieres Netlify, el flujo es casi idéntico: conecta el repo, define npm run build como comando de build y usa el adaptador oficial de Next.js. Lo importante es automatizar: el portafolio debe actualizarse empujando código, no subiendo archivos a mano.",
+        "Este portafolio está publicado en https://sixbloq.dev. El código vive en github.com/sixbloq/portfolio y cada push a main se despliega solo en Vercel.",
+        "El despliegue en sí es corto: importas el repositorio en Vercel, él detecta Next.js y pulsas Deploy. No tuve que tocar configuración de build. Lo que más tiempo me llevó fue el dominio.",
+        "Tengo sixbloq.dev registrado en Namecheap y quería usarlo. En Vercel lo añadí junto con www.sixbloq.dev en Settings → Domains; el panel te indica los registros DNS que espera. Como el DNS del dominio está delegado a los nameservers de Vercel, los registros se editan en su propio panel: un registro A para la raíz apuntando a 76.76.21.21 y un CNAME para www. La raíz tenía un A desactualizado y Vercel lo marcaba como \"Invalid Configuration\" hasta corregirlo.",
+        "Un detalle importante: el dominio también lo uso para correo. Solo toqué los registros de la web y dejé intactos los MX. Y como .dev exige HTTPS, la emisión automática del certificado de Vercel fue clave.",
+        "El resultado: actualizar el portafolio es hacer git push; no subo archivos a mano ni entro al panel cada vez.",
       ],
       en: [
-        "Having a portfolio locally is fine, but until it has a public URL it doesn't exist. This site lives on Vercel, connected directly to a GitHub repository: every push to main redeploys it automatically.",
-        "The process is short: push the project to GitHub, go to vercel.com, import the repository and Vercel detects Next.js on its own. Almost nothing needs to be configured.",
-        "What's worth taking care of is the domain: you can use the free *.vercel.app subdomain or hook up your own domain from the project settings. It's also worth reviewing environment variables if the site ever stops being static.",
-        "And if you prefer Netlify, the flow is nearly identical: connect the repo, set npm run build as the build command and use the official Next.js adapter. The important part is automating: a portfolio should update by pushing code, not by uploading files by hand.",
+        "This portfolio is live at https://sixbloq.dev. The code lives at github.com/sixbloq/portfolio and every push to main deploys automatically on Vercel.",
+        "The deployment itself is short: import the repository in Vercel, it detects Next.js and you hit Deploy. I didn't have to touch build settings. The domain was what took the most time.",
+        "I own sixbloq.dev, registered at Namecheap, and wanted to use it. In Vercel I added it along with www.sixbloq.dev under Settings → Domains; the panel tells you which DNS records it expects. Since the domain's DNS is delegated to Vercel's nameservers, records are edited in Vercel's own panel: an A record for the apex pointing to 76.76.21.21 and a CNAME for www. The apex had an outdated A and Vercel kept flagging it as \"Invalid Configuration\" until I fixed it.",
+        "One important detail: I also use the domain for email. I only touched the web records and left the MX records untouched. And since .dev requires HTTPS, Vercel's automatic certificate issuance was key.",
+        "The result: updating the portfolio is just git push; I never upload files by hand or open the dashboard.",
       ],
     },
   },
