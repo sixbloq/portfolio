@@ -6,6 +6,7 @@ import type { Localized } from "@/lib/i18n";
 export const site = {
   name: "Ignacio Saavedra",
   handle: "sixbloq",
+  url: "https://sixbloq.dev",
   email: "ignacio.saavedra@sixbloq.dev",
   cvUrl: "/cv.pdf",
   location: {

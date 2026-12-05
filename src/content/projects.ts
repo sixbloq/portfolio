@@ -52,5 +52,6 @@ export const projects: Project[] = [
     tags: ["Next.js", "React", "Tailwind", "TypeScript"],
     year: "2026",
     repo: "https://github.com/sixbloq/portfolio",
+    demo: "https://sixbloq.dev",
   },
 ];
