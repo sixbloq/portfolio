@@ -95,9 +95,18 @@ export const site = {
       icon: "linkedin",
     },
     {
+      label: "Discord",
+      href: "https://discord.gg/jV8zGx94BA",
+      icon: "discord",
+    },
+    {
       label: "Email",
       href: "mailto:ignacio.saavedra@sixbloq.dev",
       icon: "mail",
     },
-  ] satisfies { label: string; href: string; icon: "github" | "linkedin" | "mail" }[],
+  ] satisfies {
+    label: string;
+    href: string;
+    icon: "github" | "linkedin" | "discord" | "mail";
+  }[],
 };

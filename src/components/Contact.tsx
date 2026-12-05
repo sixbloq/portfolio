@@ -2,7 +2,7 @@
 
 import { Copy, Check, Mail, MapPin } from "lucide-react";
 import { useState } from "react";
-import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
+import { DiscordIcon, GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
 import { useLanguage } from "@/components/LanguageProvider";
 import { Reveal } from "@/components/Reveal";
 import { Section, SectionHeading } from "@/components/Section";
@@ -11,6 +11,7 @@ import { site } from "@/content/site";
 const socialIcons = {
   github: GithubIcon,
   linkedin: LinkedinIcon,
+  discord: DiscordIcon,
   mail: Mail,
 };
 

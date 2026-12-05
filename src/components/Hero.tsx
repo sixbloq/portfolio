@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { ArrowRight, Download, Mail } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
+import { DiscordIcon, GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
 import { useLanguage } from "@/components/LanguageProvider";
 import { site } from "@/content/site";
 
 const socialIcons = {
   github: GithubIcon,
   linkedin: LinkedinIcon,
+  discord: DiscordIcon,
   mail: Mail,
 };
 
