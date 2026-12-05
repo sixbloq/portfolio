@@ -1,0 +1,57 @@
+import type { Localized } from "@/lib/i18n";
+
+export type SecurityKind = "cert" | "writeup" | "ctf";
+
+export type SecurityItem = {
+  kind: SecurityKind;
+  title: string;
+  issuer: string;
+  date?: string;
+  description: Localized;
+  link?: string;
+};
+
+export const securityItems: SecurityItem[] = [
+  {
+    kind: "cert",
+    title: "Pre-Security Certificate",
+    issuer: "TryHackMe",
+    date: "2025",
+    description: {
+      es: "Certificación introductoria de ciberseguridad: fundamentos de redes, Linux, web y seguridad ofensiva básica sobre laboratorios prácticos.",
+      en: "Introductory cybersecurity certification: networking, Linux, web fundamentals and basic offensive security on hands-on labs.",
+    },
+    link: "https://tryhackme.com/p/sixbloq",
+  },
+  {
+    kind: "cert",
+    title: "Introduction to Cybersecurity",
+    issuer: "Cisco",
+    date: "2025",
+    description: {
+      es: "Fundamentos de ciberseguridad: amenazas comunes, protección de datos, seguridad de redes y concienciación en el entorno digital.",
+      en: "Cybersecurity fundamentals: common threats, data protection, network security and awareness in the digital world.",
+    },
+    link: "https://www.netacad.com",
+  },
+  {
+    kind: "cert",
+    title: "Networking Basics",
+    issuer: "Cisco Networking Academy",
+    description: {
+      es: "Fundamentos de redes: modelos de comunicación, direccionamiento IP, protocolos y resolución de problemas básicos.",
+      en: "Networking fundamentals: communication models, IP addressing, protocols and basic troubleshooting.",
+    },
+    link: "https://www.netacad.com",
+  },
+  {
+    kind: "cert",
+    title: "Fundamentos de ciberseguridad",
+    issuer: "Cisco Networking Academy",
+    description: {
+      es: "Conceptos esenciales de seguridad: amenazas, vulnerabilidades, defensa y respuesta ante incidentes.",
+      en: "Essential security concepts: threats, vulnerabilities, defense and incident response.",
+    },
+    link: "https://www.netacad.com",
+  },
+];

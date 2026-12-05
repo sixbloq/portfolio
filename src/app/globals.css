@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@theme {
+  --color-paper: #e8e5dc;
+  --color-ink: #141414;
+  --color-vermilion: #c92a1d;
+  --color-concrete: #d2cfc5;
+}
+
+:root {
+  --background: #e8e5dc;
+  --foreground: #141414;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 20, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 20, 0.055) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+::selection {
+  background: #c92a1d;
+  color: #e8e5dc;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e8e5dc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #141414;
+}
+
+/* ---------- Brutalist primitives ---------- */
+
+.hard-shadow {
+  box-shadow: 4px 4px 0 0 #141414;
+}
+
+.hard-shadow-sm {
+  box-shadow: 2px 2px 0 0 #141414;
+}
+
+.hard-shadow-lg {
+  box-shadow: 8px 8px 0 0 #141414;
+}
+
+.hard-shadow-red {
+  box-shadow: 4px 4px 0 0 #c92a1d;
+}
+
+/* Japanese typography helpers */
+.jp {
+  font-family:
+    "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", sans-serif;
+}
+
+.jp-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 0.4em;
+}
+
+/* Hanko-style seal */
+.hanko {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 2px solid #c92a1d;
+  color: #c92a1d;
+  font-family:
+    "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1;
+  transform: rotate(-3deg);
+}
+
+/* Exposed grid used behind the hero */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 20, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 20, 0.09) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.mask-fade {
+  mask-image: radial-gradient(
+    ellipse 80% 60% at 50% 0%,
+    black 40%,
+    transparent 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 80% 60% at 50% 0%,
+    black 40%,
+    transparent 100%
+  );
+}
+
+/* Drop cap for blog articles */
+.dropcap::first-letter {
+  float: left;
+  padding-right: 0.5rem;
+  font-size: 3.75rem;
+  font-weight: 900;
+  line-height: 0.8;
+  color: #c92a1d;
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
+/* Scroll reveal (see components/Reveal.tsx). Without JS the content is
+   visible by default and only scripted browsers animate it in. */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (scripting: enabled) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+      opacity 0.5s ease-out,
+      transform 0.5s ease-out;
+  }
+
+  .reveal[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fade-up,
+  .marquee-track {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
