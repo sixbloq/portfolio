@@ -80,7 +80,7 @@ export const site = {
     },
     {
       group: { es: "Lenguajes", en: "Languages" },
-      items: ["Python", "C++", "C#", "JavaScript", "Lua", "Bash"],
+      items: ["Python", "TypeScript", "C++", "C#", "JavaScript", "Lua", "Bash"],
     },
     {
       group: { es: "Sistemas operativos", en: "Operating systems" },

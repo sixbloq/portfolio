@@ -10,8 +10,8 @@ export type Project = {
 };
 
 /**
- * Proyectos que aparecen en la sección "Proyectos".
- * Revisa que las URLs de los repos existan en tu GitHub.
+ * Proyectos que aparecen en la sección "Proyectos", alineados con
+ * github.com/sixbloq. Revisa que las URLs de los repos existan.
  */
 export const projects: Project[] = [
   {
@@ -21,7 +21,7 @@ export const projects: Project[] = [
       en: "Phishing analyzer for .eml emails, 100% offline. It inspects headers, SPF/DKIM/DMARC, links, attachments and urgency language, and outputs a scored verdict. Python standard library only.",
     },
     tags: ["Python", "Seguridad", "CLI", "Email"],
-    year: "2025",
+    year: "2026",
     repo: "https://github.com/sixbloq/phish-analyzer",
   },
   {
@@ -31,8 +31,38 @@ export const projects: Project[] = [
       en: "Concurrent TCP port scanner with no external dependencies. Supports IP, hostname or CIDR, port lists and ranges, banner-based service detection and JSON output for automation.",
     },
     tags: ["Python", "Redes", "Concurrencia", "CLI"],
-    year: "2025",
+    year: "2026",
     repo: "https://github.com/sixbloq/port-scanner",
+  },
+  {
+    title: "Albion Gremio Bot",
+    description: {
+      es: "Bot de Discord para un gremio de Albion Online (Python, discord.py): verificación de miembros, reclutamiento con tickets, eventos y ausencias, economía con regears y fondo de gremio, CTAs, alianzas, reportes automáticos y permisos por rango.",
+      en: "Discord bot for an Albion Online guild (Python, discord.py): member verification, ticket-based recruitment, events and absences, regear and guild-fund economy, CTAs, alliances, automatic reports and rank-based permissions.",
+    },
+    tags: ["Python", "discord.py", "Bot", "Automatización"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/AlbionGremio-Bot",
+  },
+  {
+    title: "Safe Way",
+    description: {
+      es: "App móvil tipo Waze construida con Expo y React Native para visualizar zonas peligrosas en un mapa: marcadores por nivel de riesgo, reportes de incidentes con geolocalización, login local y suscripción VIP simulada.",
+      en: "Waze-style mobile app built with Expo and React Native to visualize dangerous areas on a map: risk-level markers, geolocated incident reports, local login and a mocked VIP subscription.",
+    },
+    tags: ["React Native", "Expo", "TypeScript", "Móvil"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/safe-way-app",
+  },
+  {
+    title: "Arch Installer Tools",
+    description: {
+      es: "Instalador interactivo (dialog) de herramientas de pentesting y ocio para Arch Linux, por categorías (reconocimiento, explotación, post-explotación): detecta lo ya instalado y muestra un resumen final.",
+      en: "Interactive (dialog) pentesting and entertainment tool installer for Arch Linux, organized by category (recon, exploitation, post-exploitation): it detects what's already installed and prints a final summary.",
+    },
+    tags: ["Bash", "Arch Linux", "Pentesting", "CLI"],
+    year: "2025",
+    repo: "https://github.com/sixbloq/Arch-Installer-tools-for-Pentest",
   },
   {
     title: "Control y monitoreo de laboratorios",
