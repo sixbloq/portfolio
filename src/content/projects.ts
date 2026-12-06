@@ -35,6 +35,36 @@ export const projects: Project[] = [
     repo: "https://github.com/sixbloq/port-scanner",
   },
   {
+    title: "Log Sentinel",
+    description: {
+      es: "Mini-SIEM de línea de comandos en Python: lee auth.log/secure o access.log de nginx/Apache, normaliza eventos y los correlaciona con reglas de detección. Sin dependencias externas y sin enviar nada a ningún servicio.",
+      en: "Command-line mini-SIEM in Python: reads auth.log/secure or nginx/Apache access.log, normalizes events and correlates them with detection rules. No external dependencies and nothing sent to any service.",
+    },
+    tags: ["Python", "Blue Team", "SIEM", "Logs"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/log-sentinel",
+  },
+  {
+    title: "Linux Audit",
+    description: {
+      es: "Auditoría de seguridad de Linux en modo solo lectura: SUID, permisos, cuentas, SSH, puertos, firewall y contraseñas. Sin dependencias y se degrada con elegancia cuando no hay privilegios.",
+      en: "Read-only Linux security audit: SUID, permissions, accounts, SSH, ports, firewall and passwords. No dependencies and it degrades gracefully without privileges.",
+    },
+    tags: ["Python", "Linux", "Hardening", "CLI"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/linux-audit",
+  },
+  {
+    title: "Hash Cracker",
+    description: {
+      es: "Hash cracker educativo en Python: ataque por diccionario, reglas, fuerza bruta y máscaras, sin dependencias externas. El hash no se «invierte»: se compara con los candidatos.",
+      en: "Educational hash cracker in Python: dictionary, rules, brute force and mask attacks, with no external dependencies. The hash is never “reversed”: it is compared against candidates.",
+    },
+    tags: ["Python", "CTF", "Educativo", "Seguridad"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/hash-cracker",
+  },
+  {
     title: "Albion Gremio Bot",
     description: {
       es: "Bot de Discord para un gremio de Albion Online (Python, discord.py): verificación de miembros, reclutamiento con tickets, eventos y ausencias, economía con regears y fondo de gremio, CTAs, alianzas, reportes automáticos y permisos por rango.",
@@ -53,6 +83,26 @@ export const projects: Project[] = [
     tags: ["React Native", "Expo", "TypeScript", "Móvil"],
     year: "2026",
     repo: "https://github.com/sixbloq/safe-way-app",
+  },
+  {
+    title: "Discord RPC Suite",
+    description: {
+      es: "Rich Presence ligero y configurable para Discord en Windows y Linux (Python + Tkinter): imágenes, mensajes rotativos, reglas por aplicación y variables dinámicas desde una interfaz oscura. El servicio en segundo plano consume unos 20–25 MB de RAM.",
+      en: "Lightweight, configurable Discord Rich Presence for Windows and Linux (Python + Tkinter): images, rotating messages, per-app rules and dynamic variables from a dark UI. The background service uses about 20–25 MB of RAM.",
+    },
+    tags: ["Python", "Tkinter", "Discord", "Escritorio"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/DiscordRPC-Suite",
+  },
+  {
+    title: "GameServerManager",
+    description: {
+      es: "CLI en Rust para crear y gestionar servidores de juego dedicados: gestión nativa de procesos con PID y logs (sin screen/tmux), catálogo de juegos, integración con SteamCMD y configuración por servidor.",
+      en: "Rust CLI to create and manage dedicated game servers: native process management with PID files and logs (no screen/tmux), a game catalogue, SteamCMD integration and per-server configuration.",
+    },
+    tags: ["Rust", "CLI", "Servidores", "SteamCMD"],
+    year: "2026",
+    repo: "https://github.com/sixbloq/GamerServerManager",
   },
   {
     title: "Arch Installer Tools",
@@ -76,8 +126,8 @@ export const projects: Project[] = [
   {
     title: "Este portafolio",
     description: {
-      es: "Sitio bilingüe ES/EN construido con Next.js, React y Tailwind CSS, con blog incluido y despliegue continuo en Vercel.",
-      en: "Bilingual ES/EN site built with Next.js, React and Tailwind CSS, with a built-in blog and continuous deployment on Vercel.",
+      es: "Sitio bilingüe ES/EN construido con Next.js, React y Tailwind CSS, con blog incluido, modo oscuro y despliegue continuo en Vercel.",
+      en: "Bilingual ES/EN site built with Next.js, React and Tailwind CSS, with a built-in blog, dark mode and continuous deployment on Vercel.",
     },
     tags: ["Next.js", "React", "Tailwind", "TypeScript"],
     year: "2026",

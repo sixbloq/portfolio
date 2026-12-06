@@ -54,4 +54,15 @@ export const securityItems: SecurityItem[] = [
     },
     link: "https://www.netacad.com",
   },
+  {
+    kind: "writeup",
+    title: "Writeups de Hack The Box",
+    issuer: "GitHub",
+    date: "2026",
+    description: {
+      es: "Resoluciones de máquinas de Hack The Box publicadas en mi repositorio: enumeración, explotación y escalada de privilegios, paso a paso.",
+      en: "Hack The Box machine writeups published in my repository: enumeration, exploitation and privilege escalation, step by step.",
+    },
+    link: "https://github.com/sixbloq/htb-writeups",
+  },
 ];
