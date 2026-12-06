@@ -42,7 +42,7 @@ export function BlogIndex() {
             <Reveal key={post.slug} delay={index * 60}>
               <Link
                 href={`/blog/${post.slug}`}
-                className="group block border-2 border-ink bg-paper hard-shadow transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_#c92a1d]"
+                className="group block border-2 border-ink bg-paper hard-shadow transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--vermilion)]"
               >
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b-2 border-ink bg-concrete/70 px-4 py-1.5 font-mono text-[10px] font-bold uppercase tracking-wider">
                   <time dateTime={post.date}>{formatDate(post.date, lang)}</time>

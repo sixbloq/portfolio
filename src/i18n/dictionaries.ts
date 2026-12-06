@@ -9,6 +9,10 @@ const es = {
     blog: "Blog",
     contact: "Contacto",
   },
+  theme: {
+    toLight: "Cambiar a modo claro",
+    toDark: "Cambiar a modo oscuro",
+  },
   common: {
     available: "Disponible para oportunidades",
     viewProjects: "Ver proyectos",
@@ -84,6 +88,10 @@ const en: Dictionary = {
     experience: "Experience",
     blog: "Blog",
     contact: "Contact",
+  },
+  theme: {
+    toLight: "Switch to light mode",
+    toDark: "Switch to dark mode",
   },
   common: {
     available: "Open to opportunities",

@@ -3,18 +3,37 @@
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-vermilion: var(--vermilion);
+  --color-concrete: var(--concrete);
 }
 
-@theme {
-  --color-paper: #e8e5dc;
-  --color-ink: #141414;
-  --color-vermilion: #c92a1d;
-  --color-concrete: #d2cfc5;
-}
-
+/* Paleta en bruto: los valores del modo claro viven en :root y los del
+   oscuro en .dark. El sitio arranca en oscuro (clase "dark" en <html>). */
 :root {
-  --background: #e8e5dc;
-  --foreground: #141414;
+  color-scheme: light;
+
+  --paper: #e8e5dc;
+  --ink: #141414;
+  --vermilion: #c92a1d;
+  --concrete: #d2cfc5;
+  --grid-line: rgba(20, 20, 20, 0.055);
+  --grid-line-strong: rgba(20, 20, 20, 0.09);
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --paper: #111111;
+  --ink: #e8e5dc;
+  --vermilion: #e0473a;
+  --concrete: #262626;
+  --grid-line: rgba(232, 229, 220, 0.05);
+  --grid-line-strong: rgba(232, 229, 220, 0.08);
 }
 
 html {
@@ -26,14 +45,14 @@ body {
   color: var(--foreground);
   font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   background-image:
-    linear-gradient(to right, rgba(20, 20, 20, 0.055) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(20, 20, 20, 0.055) 1px, transparent 1px);
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
 ::selection {
-  background: #c92a1d;
-  color: #e8e5dc;
+  background: var(--vermilion);
+  color: var(--paper);
 }
 
 ::-webkit-scrollbar {
@@ -41,29 +60,29 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #e8e5dc;
+  background: var(--paper);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #141414;
+  background: var(--ink);
 }
 
 /* ---------- Brutalist primitives ---------- */
 
 .hard-shadow {
-  box-shadow: 4px 4px 0 0 #141414;
+  box-shadow: 4px 4px 0 0 var(--ink);
 }
 
 .hard-shadow-sm {
-  box-shadow: 2px 2px 0 0 #141414;
+  box-shadow: 2px 2px 0 0 var(--ink);
 }
 
 .hard-shadow-lg {
-  box-shadow: 8px 8px 0 0 #141414;
+  box-shadow: 8px 8px 0 0 var(--ink);
 }
 
 .hard-shadow-red {
-  box-shadow: 4px 4px 0 0 #c92a1d;
+  box-shadow: 4px 4px 0 0 var(--vermilion);
 }
 
 /* Japanese typography helpers */
@@ -86,8 +105,8 @@ body {
   justify-content: center;
   width: 3.5rem;
   height: 3.5rem;
-  border: 2px solid #c92a1d;
-  color: #c92a1d;
+  border: 2px solid var(--vermilion);
+  color: var(--vermilion);
   font-family:
     "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN",
     "Yu Gothic", sans-serif;
@@ -99,8 +118,8 @@ body {
 /* Exposed grid used behind the hero */
 .bg-grid {
   background-image:
-    linear-gradient(to right, rgba(20, 20, 20, 0.09) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(20, 20, 20, 0.09) 1px, transparent 1px);
+    linear-gradient(to right, var(--grid-line-strong) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line-strong) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
@@ -124,7 +143,7 @@ body {
   font-size: 3.75rem;
   font-weight: 900;
   line-height: 0.8;
-  color: #c92a1d;
+  color: var(--vermilion);
 }
 
 /* ---------- Motion ---------- */

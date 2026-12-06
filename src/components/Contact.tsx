@@ -59,7 +59,7 @@ export function Contact() {
               <div className="mt-7 flex flex-wrap items-center gap-3">
                 <a
                   href={`mailto:${site.email}`}
-                  className="inline-flex items-center gap-2 border-2 border-paper bg-vermilion px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-widest text-paper shadow-[4px_4px_0_0_#e8e5dc] transition-all hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none"
+                  className="inline-flex items-center gap-2 border-2 border-paper bg-vermilion px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-widest text-paper shadow-[4px_4px_0_0_var(--paper)] transition-all hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none"
                 >
                   <Mail size={15} />
                   {site.email}

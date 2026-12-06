@@ -35,7 +35,7 @@ export function Blog() {
           <Reveal key={post.slug} delay={index * 70}>
             <Link
               href={`/blog/${post.slug}`}
-              className="group flex h-full flex-col border-2 border-ink bg-paper hard-shadow transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_#c92a1d]"
+              className="group flex h-full flex-col border-2 border-ink bg-paper hard-shadow transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--vermilion)]"
             >
               <div className="flex items-center justify-between gap-2 border-b-2 border-ink bg-concrete/70 px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-wider">
                 <time dateTime={post.date}>{formatDate(post.date, lang)}</time>

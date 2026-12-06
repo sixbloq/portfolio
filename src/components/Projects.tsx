@@ -22,7 +22,7 @@ export function Projects() {
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, index) => (
           <Reveal key={project.title} delay={index * 80}>
-            <article className="group flex h-full flex-col border-2 border-ink bg-paper hard-shadow transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_#141414]">
+            <article className="group flex h-full flex-col border-2 border-ink bg-paper hard-shadow transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--ink)]">
               <header className="flex items-center justify-between border-b-2 border-ink bg-ink px-4 py-2 text-paper">
                 <span className="font-mono text-[10px] font-bold uppercase tracking-[0.25em] text-paper/60">
                   P-{String(index + 1).padStart(2, "0")}

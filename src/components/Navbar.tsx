@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
+import { useTheme } from "@/components/ThemeProvider";
 import { site } from "@/content/site";
 import type { Lang } from "@/lib/i18n";
 
@@ -34,6 +35,24 @@ function LanguageToggle() {
         </button>
       ))}
     </div>
+  );
+}
+
+function ThemeToggle() {
+  const { t } = useLanguage();
+  const { theme, toggle } = useTheme();
+  const label = theme === "dark" ? t.theme.toLight : t.theme.toDark;
+
+  return (
+    <button
+      type="button"
+      onClick={toggle}
+      aria-label={label}
+      title={label}
+      className="border-2 border-ink bg-paper p-1.5 text-ink transition-colors hover:bg-ink hover:text-paper"
+    >
+      {theme === "dark" ? <Sun size={14} /> : <Moon size={14} />}
+    </button>
   );
 }
 
@@ -92,10 +111,12 @@ export function Navbar() {
             ))}
           </ul>
           <LanguageToggle />
+          <ThemeToggle />
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
           <LanguageToggle />
+          <ThemeToggle />
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}
