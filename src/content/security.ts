@@ -55,6 +55,16 @@ export const securityItems: SecurityItem[] = [
     link: "https://www.netacad.com",
   },
   {
+    kind: "cert",
+    title: "Ethical Hacker Certification",
+    issuer: "Cisco Networking Academy",
+    description: {
+      es: "Certificación en hacking ético: fundamentos de seguridad ofensiva, mentalidad del atacante y pruebas de penetración éticas.",
+      en: "Ethical hacking certification: offensive security fundamentals, attacker mindset and ethical penetration testing.",
+    },
+    link: "https://www.netacad.com",
+  },
+  {
     kind: "writeup",
     title: "Writeups de Hack The Box",
     issuer: "GitHub",

@@ -27,8 +27,8 @@ export const site = {
   } satisfies Localized,
   bio: [
     {
-      es: "Soy Técnico en Informática egresado, mención Ciberseguridad. Tengo experiencia en soporte técnico N1 y en automatización de procesos ETL y bases de datos, además de certificaciones como Pre-Security (TryHackMe) e Introduction to Cybersecurity (Cisco). Actualmente preparo el eJPT.",
-      en: "I'm a Computer Technician graduate with a Cybersecurity mention. I have experience in L1 technical support and in automating ETL processes and databases, plus certifications such as Pre-Security (TryHackMe) and Introduction to Cybersecurity (Cisco). I'm currently preparing for the eJPT.",
+      es: "Soy Técnico en Informática egresado, mención Ciberseguridad. Tengo experiencia en soporte técnico N1 y en automatización de procesos ETL y bases de datos, además de certificaciones como Pre-Security (TryHackMe), Introduction to Cybersecurity y Ethical Hacker (Cisco).",
+      en: "I'm a Computer Technician graduate with a Cybersecurity mention. I have experience in L1 technical support and in automating ETL processes and databases, plus certifications such as Pre-Security (TryHackMe), Introduction to Cybersecurity and Ethical Hacker (Cisco).",
     },
     {
       es: "Quiero incorporarme a un equipo de ciberseguridad ofensiva, análisis de vulnerabilidades o SOC donde aportar capacidad de automatización y análisis técnico. Fuera del trabajo experimento con laboratorios y CTFs y construyo mis propias herramientas, como un analizador de phishing y un escáner de puertos en Python.",
